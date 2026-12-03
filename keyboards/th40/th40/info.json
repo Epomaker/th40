@@ -1,7 +1,7 @@
 {
     "keyboard_name": "EPOMAKER TH40",
     "manufacturer": "RDMCTMZT",
-    "maintainer": "RDMCTMZT",
+    "maintainer": "Epomaker",
     "usb": {
         "vid": "0x36B0",
         "pid": "0x304E",
